@@ -4311,7 +4311,7 @@ function nstopNearby(lat, lng, silent, note){
     nstopStart();
   }).catch(() => {
     nsBar('정류장 정보를 불러오지 못했습니다', true);
-    if (box) box.innerHTML = '<p class="nstop-empty">가까운 정류장 정보를 불러오지 못했습니다. '
+    if (box) box.innerHTML = '<p class="nstop-empty">이 지역은 TAGO 실시간 도착정보가 제공되지 않아 아래 시간표 기준으로 안내합니다. '
       + '<button type="button" class="nstop-link" data-ns-retry>다시 찾기</button></p>';
   });
 }
